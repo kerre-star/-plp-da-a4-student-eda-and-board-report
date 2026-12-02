@@ -2,7 +2,7 @@
 
 ## Live dashboard
 
-**Public link:** <PASTE YOUR LOOKER STUDIO LINK HERE>
+**Public link:** https://docs.google.com/spreadsheets/d/1z3NvfUt7Q7TWo9aWZ2dkx8e3lZayw30iDLemEr-_vxg/edit?usp=sharing
 
 The dashboard is shared with **Anyone with the link can view** and is built from the same 1,000 orders (1 January to 29 June 2026) as the board report.
 
