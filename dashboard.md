@@ -2,7 +2,7 @@
 
 ## Live dashboard
 
-**Public link:** https://datastudio.google.com/s/t4It2xuLT9Q
+**Public link:** [https://datastudio.google.com/s/t4It2xuLT9Q](https://datastudio.google.com/reporting/e3b10c70-8b5a-434d-ac45-8e4f1310c154)
 
 The dashboard is shared with **Anyone with the link can view** and is built from the same 1,000 orders (1 January to 29 June 2026) as the board report.
 
